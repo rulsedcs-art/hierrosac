@@ -1,0 +1,9 @@
+
+{
+  "name": "Hierros AC - Herrería Profesional",
+  "description": "Sitio web profesional para taller de herrería Hierros AC en Río Cuarto. Especialistas en trailers, rejas a medida y kits de asadores.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
